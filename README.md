@@ -6,7 +6,7 @@ Real Fix or Fake Fix? is a help-desk party game for groups of coworkers, where y
 
 ## Play it
 
-**[Add your game's web address here]**
+**[https://druhardua.github.io/Real_Fix_or_Fake_Fix/](https://druhardua.github.io/Real_Fix_or_Fake_Fix/)**
 
 You need one phone or computer for the host. Sharing the screen on a video call works well. Any size of group can play, and no one needs to sign in.
 
